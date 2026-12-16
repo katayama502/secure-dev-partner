@@ -95,6 +95,48 @@ https://raw.githubusercontent.com/katayama502/secure-dev-partner/main/prompts/fu
 </div>
 </section>
 
+<section id="why" style="max-width: 1080px; margin: 0 auto; padding: 88px 24px 0">
+<h2 style="margin: 0 0 8px; font-size: 30px; font-weight: 900; line-height: 1.4">なぜ「エンジニアの視点」と言えるのか</h2>
+<p style="margin: 0 0 32px; color: #4A5751; font-size: 16px; max-width: 42em">作者の感覚で書いた指示ではありません。開発の現場で実際に使われている、公開された基準をもとに、一つひとつの指示を書いています。もとにした資料は、誰でも無料で読めます。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 700; color: #0B6B4F; letter-spacing: 0.06em">何を守るか</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">OWASP Top 10:2025</h3>
+<p style="margin: 0; font-size: 15px; color: #3A4640">Web アプリで特に重大な危険を10種類にまとめた、開発者向けの標準的な資料です。権限の確認もれ、設定のミス、ライブラリの問題、エラー処理の不備などを、指示文の安全基準の土台にしています。</p>
+<a href="https://owasp.org/Top10/2025/" style="font-size: 14px; font-weight: 700; padding: 10px 0">owasp.org で読む</a>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 700; color: #0B6B4F; letter-spacing: 0.06em">どう進めるか</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">NIST SSDF（SP 800-218）</h3>
+<p style="margin: 0; font-size: 15px; color: #3A4640">米国の国立標準技術研究所がまとめた、安全なソフトウェア開発の基本の進め方です。安全対策をあと付けにせず、作る工程に最初から組み込む考え方を、確認→設計→実装→検証→引き渡しの流れに取り入れています。</p>
+<a href="https://csrc.nist.gov/projects/ssdf" style="font-size: 14px; font-weight: 700; padding: 10px 0">csrc.nist.gov で読む</a>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 700; color: #0B6B4F; letter-spacing: 0.06em">日本の基準</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">IPA「安全なウェブサイトの作り方」</h3>
+<p style="margin: 0; font-size: 15px; color: #3A4640">情報処理推進機構（IPA）が、実際に届け出のあった弱点をもとに、原因そのものをなくす対策を示した資料です。SQL の書き方、画面への出力、パスワードの扱いについての指示を、これに合わせています。</p>
+<a href="https://www.ipa.go.jp/security/vuln/websecurity/about.html" style="font-size: 14px; font-weight: 700; padding: 10px 0">ipa.go.jp で読む</a>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 700; color: #0B6B4F; letter-spacing: 0.06em">具体的な書き方</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">OWASP Cheat Sheet と LLM Top 10</h3>
+<p style="margin: 0; font-size: 15px; color: #3A4640">パスワードの保存方式は OWASP の Password Storage Cheat Sheet に、AI を組み込むときの注意は OWASP Top 10 for LLM Applications のプロンプトインジェクションの項目に合わせています。</p>
+<a href="https://cheatsheetseries.owasp.org/" style="font-size: 14px; font-weight: 700; padding: 10px 0">cheatsheetseries.owasp.org で読む</a>
+</div>
+</div>
+<div style="margin-top: 20px; background: #10201A; color: #F5F6F1; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">安全だけでなく、仕事の進め方もエンジニアと同じです</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 15px; color: #C9D3CD">
+<div style="flex: 1 1 400px; min-width: 0">作る前に、目的と使う人とデータを確認する</div>
+<div style="flex: 1 1 400px; min-width: 0">自分で置いた前提を、隠さずに書く</div>
+<div style="flex: 1 1 400px; min-width: 0">正しい入力だけでなく、空欄や不正な値も試す</div>
+<div style="flex: 1 1 400px; min-width: 0">確かめていないことを、確かめたと言わない</div>
+</div>
+<a href="https://github.com/katayama502/secure-dev-partner/blob/main/docs/rationale.md" style="color: #7EDDB6; font-size: 15px; font-weight: 700; padding: 10px 0">指示と根拠の対応表を見る</a>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; color: #4A5751">上の団体から認定や推薦を受けたものではありません。公開されている資料をもとに作者がまとめたもので、効果を数値で測定したものでもありません。</p>
+</section>
+
 <section style="max-width: 1080px; margin: 0 auto; padding: 88px 24px 0">
 <h2 style="margin: 0 0 8px; font-size: 30px; font-weight: 900; line-height: 1.4">たとえば、こんな会話になります</h2>
 <p style="margin: 0 0 32px; color: #4A5751; font-size: 16px">いきなりコードを書かず、まず確認から始まります。</p>
@@ -125,7 +167,7 @@ https://raw.githubusercontent.com/katayama502/secure-dev-partner/main/prompts/fu
 - 秘密情報はコードに書かず環境変数へ。.envは.gitignoreに入れる。私が本物のキーを貼ったら、無効化と再発行を促す
 - 入力はすべてサーバー側で検証。SQLはプレースホルダ。画面出力はエスケープ
 - 権限はサーバー側で毎回確認。他人のデータにIDの書き換えで届かないようにする
-- パスワードはArgon2idかbcrypt。認証は自作せず実績のある仕組みを使う
+- パスワードはArgon2id(使えなければscrypt)で保存。認証は自作せず実績のある仕組みを使う
 - 本番でデバッグ表示を切る。CORSの*を避ける。DBは既定で非公開
 - エラー時は拒否に倒し、詳細は利用者に見せない
 - 実在し保守されているライブラリだけを使う

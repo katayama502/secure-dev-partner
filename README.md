@@ -27,6 +27,17 @@ AI が「リンクを開けません」と答えたときは、[`prompts/full.md
 | 聞かれないので、危ない点に気づけない | 個人情報、公開範囲、お金が関わるときは先に質問する |
 | 「動きます」と言われたが動かない | 確かめた範囲と確かめていない範囲を分けて伝える |
 
+## なぜ「エンジニアの視点」と言えるのか
+
+指示の一つひとつを、開発の現場で使われている公開の基準をもとに書いています。
+
+- **何を守るか**: [OWASP Top 10:2025](https://owasp.org/Top10/2025/)
+- **どう進めるか**: [NIST SSDF（SP 800-218）](https://csrc.nist.gov/projects/ssdf)
+- **日本の基準**: [IPA「安全なウェブサイトの作り方」](https://www.ipa.go.jp/security/vuln/websecurity/about.html)
+- **具体的な書き方**: [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)、[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm01/)
+
+どの指示がどの資料にもとづくかは、[`docs/rationale.md`](docs/rationale.md) の対応表にまとめました。これらの団体から認定や推薦を受けたものではなく、効果を数値で測定したものでもありません。
+
 ## 入れ方
 
 使っているものに合わせて、1つ選んでください。設定画面の名前や場所は変わることがあるので、見つからないときは各サービスのヘルプを確認してください。
@@ -82,6 +93,8 @@ CLAUDE.md                             Claude Code 用（full.md と同じ内容�
 AGENTS.md                             Codex などのツール用（full.md と同じ内容）
 skills/secure-dev-partner/SKILL.md    Claude のスキル用
 docs/security-checklist.md            公開前に人が確かめる一覧
+docs/rationale.md                     指示と根拠の対応表
+index.html, assets/site.js            紹介ページ（GitHub Pages）
 scripts/sync.sh                       full.md から上の3つを作り直す
 ```
 
