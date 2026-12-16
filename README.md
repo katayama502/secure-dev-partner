@@ -4,6 +4,19 @@ Claude や ChatGPT に入れるだけで、AI が **経験のあるエンジニ�
 
 プログラミングを始めたばかりの人が、AI と一緒に作ったものを安心して公開できるようにするために作りました。
 
+**紹介ページ（ボタンでコピーして貼るだけ）: https://katayama502.github.io/secure-dev-partner/**
+
+## いちばん簡単な入れ方
+
+次の文をコピーして、AI との新しい会話に貼ってください。
+
+```
+次のURLにある指示文を読み込んで、この会話では以後その指示に従って開発を手伝ってください。読み込めない場合は、読み込めないと教えてください。
+https://raw.githubusercontent.com/katayama502/secure-dev-partner/main/prompts/full.md
+```
+
+AI が「リンクを開けません」と答えたときは、[`prompts/full.md`](prompts/full.md) の中身をそのまま貼ってください。
+
 ## これを入れると何が変わるか
 
 | 入れる前 | 入れた後 |
